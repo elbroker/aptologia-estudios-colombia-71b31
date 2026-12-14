@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (2433 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (2434 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-71b31/
 
@@ -2180,6 +2180,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [UVT en Colombia: serie 2006–2026](https://elbroker.github.io/aptologia-estudios-colombia-71b31/uvt-colombia-serie-historica.html) | <https://www.aptologia.com/estudios/uvt-colombia-serie-historica> |
 | [Venta de vivienda de 2 habitaciones en Barranquilla (Colombia): mediana $ 380.000.000 para 70 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/precio-2-habitaciones-venta-barranquilla-colombia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-barranquilla-colombia> |
 | [Venta de vivienda de 2 habitaciones en Bucaramanga (Colombia): mediana $ 340.000.000 para 69 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/precio-2-habitaciones-venta-bucaramanga-colombia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-bucaramanga-colombia> |
+| [Venta de vivienda de 2 habitaciones en Cali (Colombia): mediana $ 277.000.000 para 62 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/precio-2-habitaciones-venta-cali-colombia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-cali-colombia> |
 | [Venta de vivienda de 2 habitaciones en Medellín (Colombia): mediana $ 639.000.000 para 85 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/precio-2-habitaciones-venta-medellin-colombia.html) | <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-medellin-colombia> |
 | [Venta de vivienda de 3 habitaciones en Medellín (Colombia): mediana $ 650.000.000 para 95 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/precio-3-habitaciones-venta-medellin-colombia.html) | <https://www.aptologia.com/estudios/precio-3-habitaciones-venta-medellin-colombia> |
 | [Venta de vivienda de estudio o 1 habitación en Colombia: mediana $ 420.000.000 para 50 m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/precio-estudio-o-1-habitacion-venta-colombia.html) | <https://www.aptologia.com/estudios/precio-estudio-o-1-habitacion-venta-colombia> |
