@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia (2737 estudios abiertos de Aptología)
+# Estudios de vivienda: Colombia (2738 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-colombia-71b31/
 
@@ -2514,6 +2514,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Cali (Colombia) vs Palma de Mallorca (España): Palma de Mallorca (España) es 4,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-palma-de-mallorca-es.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-palma-de-mallorca-es> |
 | [Venta en Cali (Colombia) vs Penafiel (Portugal): Penafiel (Portugal) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-penafiel-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-penafiel-pt> |
 | [Venta en Cali (Colombia) vs Porto Alegre (Brasil): Cali (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-porto-alegre-br.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-porto-alegre-br> |
+| [Venta en Cali (Colombia) vs Póvoa de Varzim (Portugal): Póvoa de Varzim (Portugal) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-povoa-de-varzim-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-povoa-de-varzim-pt> |
 | [Venta en Cali (Colombia) vs Saint-Cyprien (Francia): Saint-Cyprien (Francia) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-saint-cyprien-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-saint-cyprien-fr> |
 | [Venta en Cali (Colombia) vs Saint-Germain-en-Laye (Francia): Saint-Germain-en-Laye (Francia) es 5,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-saint-germain-en-laye-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-saint-germain-en-laye-fr> |
 | [Venta en Cali (Colombia) vs Salta (Argentina): Cali (Colombia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-colombia-71b31/comparar-venta-cali-co-vs-salta-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-salta-ar> |
